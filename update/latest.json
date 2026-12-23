@@ -1,0 +1,12 @@
+{
+  "tag_name": "v1.1.0",
+  "body": "Первая публичная версия.\n- Установщик для Windows 10 и 11\n- Проверка обновлений в настройках",
+  "assets": [
+    {
+      "name": "emberlore-update.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/ZIPLEXQ/emberlore/main/update/emberlore-1.1.0.zip",
+      "digest": "sha256:5b0d4c4977d50a846f3123c47abdcd28e04e9bcf54dd36cd56c8e910ba8a14e0",
+      "size": 3868518
+    }
+  ]
+}

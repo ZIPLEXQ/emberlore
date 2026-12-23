@@ -3,7 +3,7 @@
 Вики для вашего D&D-мира: персонажи, места, фракции, события, бестиарий и карты с метками. Программа для Windows, интерфейс на русском.
 
 ## Установка
-1. Скачайте **[Emberlore-Setup.exe](https://github.com/ZIPLEXQ/emberlore/releases/latest/download/Emberlore-Setup.exe)** и запустите.
+1. Скачайте **[Emberlore-Setup.exe](https://github.com/ZIPLEXQ/emberlore/raw/main/Emberlore-Setup.exe)** и запустите.
 2. Если Windows покажет синее окно «Система Windows защитила ваш компьютер», нажмите «Подробнее» → «Выполнить в любом случае». У программы нет платной цифровой подписи, поэтому Windows предупреждает о ней.
 
 Нужна 64-разрядная Windows 10 или 11. Права администратора не нужны.
