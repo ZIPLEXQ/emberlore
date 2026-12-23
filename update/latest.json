@@ -1,12 +1,12 @@
 {
-  "tag_name": "v1.1.0",
-  "body": "Первая публичная версия.\n- Установщик для Windows 10 и 11\n- Проверка обновлений в настройках",
+  "tag_name": "v1.1.1",
+  "body": "- Картинки в карточках, статьях и галерее больше не обрезаются сверху\n- Карточки стали выше: картинка видна почти целиком\n- У мест новое поле «Под контролем фракции» с выбором из ваших фракций",
   "assets": [
     {
       "name": "emberlore-update.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/ZIPLEXQ/emberlore/main/update/emberlore-1.1.0.zip",
-      "digest": "sha256:5b0d4c4977d50a846f3123c47abdcd28e04e9bcf54dd36cd56c8e910ba8a14e0",
-      "size": 3868518
+      "browser_download_url": "https://raw.githubusercontent.com/ZIPLEXQ/emberlore/main/update/emberlore-1.1.1.zip",
+      "digest": "sha256:4c9a76bb7d4546ef5a6990260b69bae1c7303638afe7a0081f5835fe34ce8f93",
+      "size": 3869043
     }
   ]
 }
